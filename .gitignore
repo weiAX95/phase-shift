@@ -1,0 +1,20 @@
+# Dependencies and local credentials
+node_modules/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+
+# Generated tools, tests, and video renders
+/bin/
+/checks/
+/out/
+/dist/
+/probe.m
+*.mp4
+*.mov
+*.log
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,1 @@
+{"name":"phase-shift","private":true,"version":"1.0.0","scripts":{"start":"remotion studio src/index.ts","render":"remotion render src/index.ts PhaseShift"},"dependencies":{"@ffmpeg-installer/darwin-arm64":"4.1.5","@ffprobe-installer/ffprobe":"2.1.2","@remotion/cli":"4.0.550","@remotion/media":"4.0.550","react":"19.2.4","react-dom":"19.2.4","remotion":"4.0.550"}}
